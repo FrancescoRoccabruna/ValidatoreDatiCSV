@@ -1,5 +1,5 @@
 
-Progetto: Sistema di Analisi e Pulizia Dati per Ordini Online
+Progetto: Validatore di dati csv
 
 Requisiti:
 - Python 3

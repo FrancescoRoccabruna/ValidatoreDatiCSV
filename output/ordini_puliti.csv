@@ -1,0 +1,5 @@
+id_ordine,data_ordine,email,prodotto,prezzo,email_valida,prezzo_valido,data_valida,ordine_valido
+1001,2025-06-01, mario.rossi@@mail.com,mouse,19.99,False,True,True,False
+1002,2025-06-01,lucia.bianchi@gmail.com,mouse,19.99,True,True,True,True
+1003,2025-06-02,luca.verdi@mail.it,monitor,-120.0,True,False,True,False
+1004,2025-06-03, ,tastiera,49.9,False,True,True,False

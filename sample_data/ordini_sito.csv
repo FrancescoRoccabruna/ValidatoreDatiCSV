@@ -1,0 +1,6 @@
+id_ordine,data_ordine,email,prodotto,prezzo
+1001,2025-06-01, mario.rossi@@mail.com, mouse ,19.99
+1002,2025-06-01,lucia.bianchi@gmail.com,Mouse,19.99
+1003,2025-06-02,luca.verdi@mail.it,Monitor,-120.00
+1004,2025-06-03, ,Tastiera,49.90
+1002,2025-06-01,lucia.bianchi@gmail.com,Mouse,19.99

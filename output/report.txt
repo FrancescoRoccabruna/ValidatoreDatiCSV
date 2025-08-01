@@ -1,0 +1,8 @@
+Totale ordini: 4
+Ordini validi: 1
+Ordini invalidi: 3
+
+Errori per tipo:
+- Email non valide: 2
+- Prezzi non validi: 1
+- Date non valide: 0
